@@ -8,12 +8,16 @@ ex. `,register camelwater 1000` - registers myself for the tournament as "camelw
 
 Registers yourself for a tournament. The rating parameter will only be used if the tournament organizer has allowed self-ratings. The player registration is written to the Google spreadsheet that the tournament organizer provided to the bot.
 
+#
+
 ```
 ,drop
 ```
 ex. `,drop` - unregisters myself from the tournament
 
 Drops yourself from a tournament. The player registration on the Google spreadsheet is removed.
+
+#
 
 ```
 ,forcereg
