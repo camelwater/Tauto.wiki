@@ -1,3 +1,58 @@
 ## Management Commands
 >commands used to manage tournaments that can only be used by people with `MANAGE_SERVER` permissions
 
+```
+,open [registrationChannel] [sheetsID] (selfRating=False) (open=True) (random=False) 
+```
+Opens a tournament for registrations. Players will be able to register for the tournament by using registration commands in the `registrationChannel`, which can either be the channel name or the channel ID. The bot will format the Google Sheets provided by creating to worksheets, a `Registration` sheet and a `Results` sheet. 
+
+#
+
+```
+,close
+```
+Closes the tournament registrations.
+
+#
+
+```
+,start (sheetsID) (args)
+```
+Begins the tournament with the player registrations, and generates either the the first round or the preliminary round, if necessary.
+
+#
+
+```
+,advance [player]
+<...>
+```
+Advances the given players to the next round. The `player` parameter can either be the player's number, the player's name, or the player's Discord user ID. If the player was `forceregister`ed then you cannot use a Discord ID (obviously).
+
+#
+
+```
+,next
+```
+Generates the next round's matches with the players that were advanced. 
+
+#
+
+```
+,status
+```
+Shows the current round's status: which matches have finished and which matches are still in progress.
+
+#
+
+```
+,results (roundNum=last)
+```
+Shows a round's results, defaulting to the last completed round.
+
+#
+
+```
+,finish
+,reset
+```
+Finishes the tournament if a winner has been declared, or resets the tournament if a winner hasn't yet been declared. They are the same command, so if you `reset` after a winner has been declared, it will function the same as if you did `finish`.
