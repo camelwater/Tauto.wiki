@@ -1,7 +1,5 @@
-## Server Settings Commands
->Commands to configure server settings
-
-### Prefix Commands
+## Prefix Commands
+>Commands to configure server prefixes
 
 ```
 ,prefix add [prefix]
@@ -38,7 +36,8 @@ Displays your server prefixes.
 
 #
 
-### Settings Commands
+## Settings Commands
+>Commands to configure server settings
 
 ```
 ,set [settingName] [setting]
