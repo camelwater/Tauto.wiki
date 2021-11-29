@@ -56,3 +56,10 @@ Shows a round's results, defaulting to the last completed round.
 ,reset
 ```
 Finishes the tournament if a winner has been declared, or resets the tournament if a winner hasn't yet been declared. They are the same command, so if you `reset` after a winner has been declared, it will function the same as if you did `finish`.
+
+#
+
+```
+,sheet
+```
+Provides a link to the Google Spreadsheet associated with the tournament.
