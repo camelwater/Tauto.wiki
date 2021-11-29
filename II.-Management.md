@@ -12,7 +12,7 @@ Opens a tournament for registrations. Players will be able to register for the t
 ```
 ,close
 ```
-Closes the tournament registrations.
+Closes the tournament registrations. Must be done before a tournament can be started.
 
 #
 
