@@ -19,7 +19,7 @@ Closes the tournament registrations.
 ```
 ,start (sheetsID) (args)
 ```
-Begins the tournament with the player registrations, and generates either the the first round or the preliminary round, if necessary.
+Begins the tournament with the player registrations, and generates either the the first round or the preliminary round, if necessary. If you want to skip the registration process (ie. you already have a Google Sheets with all the player registrations), you can provide the same arguments that `,open` takes; this will start a tournament immediately, skipping player registrations.
 
 #
 
