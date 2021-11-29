@@ -49,3 +49,10 @@ Sets `settingName` to `setting`.
 ,set reset (settingName)
 ```
 Resets all server settings to default; if a `settingName` is provided, then only that setting will be reset to default.
+
+#
+
+```
+,settings
+```
+Displays your server settings.
