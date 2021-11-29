@@ -1,4 +1,4 @@
->Commands used to manage tournaments that can only be used by people with `MANAGE_SERVER` permissions
+>Commands used to manage tournaments; can only be used by users with `MANAGE_SERVER` permissions
 
 #
 
