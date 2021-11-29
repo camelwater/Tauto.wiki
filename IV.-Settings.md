@@ -36,6 +36,8 @@ Resets server prefixes to the default, which are `,` and `;`.
 ```
 Displays your server prefixes.
 
+#
+
 ### Settings Commands
 
 ```
