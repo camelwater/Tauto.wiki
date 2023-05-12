@@ -7,7 +7,7 @@
 ```
 ex. `,register camelwater 1000` - registers yourself for the tournament as "camelwater" with a rating of 1000
 
-Registers yourself for a tournament. The rating parameter will only be used if the tournament organizer has allowed self-ratings. The player registration is written to the Google spreadsheet that the tournament organizer provided to the bot.
+Registers yourself for a tournament. The `rating` parameter will only be used if the tournament organizer has allowed self-ratings. The player registration is written to the Google spreadsheet that the tournament organizer provided to the bot.
 
 #
 
@@ -16,7 +16,7 @@ Registers yourself for a tournament. The rating parameter will only be used if t
 ```
 ex. `,drop` - unregisters yourself from the tournament
 
-Drops yourself from a tournament. The player registration on the Google spreadsheet is removed.
+Drops yourself from a tournament, and removes the corresponding registration from the Google spreadsheet.
 
 #
 
