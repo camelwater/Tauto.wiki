@@ -3,8 +3,9 @@
 #
 
 ```
-,open [registrationChannel] [sheetsID] (selfRating=False) (open=True) (random=False) 
+,open [registrationChannel] [sheetsID] (selfRating=False) (format=single) (seeding=True) (bracket=True) 
 ```
+ex. `open #reg-channel HFjlk123hasd1982kjhasd81dDDa` - opens a seeded, single-elimination bracket tournament for registration in #reg-channel
 Opens a tournament for registrations. Players will be able to register for the tournament by using registration commands in the `registrationChannel`, which can either be the channel name or the channel ID. The bot will format the Google Sheets provided by creating to worksheets, a `Registration` sheet and a `Results` sheet. 
 
 #
@@ -27,6 +28,11 @@ Begins the tournament with the player registrations, and generates either the th
 ,advance [player]
 <...>
 ```
+ex. 
+```,advance 
+player
+2
+``` - advances players "player" and [2] to the next round
 Advances the given players to the next round. The `player` parameter can either be the player's number, the player's name, or the player's Discord user ID. If the player was `forceregister`ed then you cannot use a Discord ID (obviously).
 
 #
