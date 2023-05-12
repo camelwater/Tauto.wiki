@@ -30,7 +30,7 @@ Begins the tournament with the player registrations, and generates either the th
 <...>
 ```
 ex. 
-```js
+```java
 // advances players "player" and [2] to the next round
 ,advance 
 player
