@@ -34,7 +34,8 @@ ex.
 ,advance 
 player
 2
-``` - advances players "player" and [2] to the next round
+``` 
+- advances players "player" and [2] to the next round
 
 Advances the given players to the next round. The `player` parameter can either be the player's number, the player's name, or the player's Discord user ID. If the player was `forceregister`ed then you cannot use a Discord ID (obviously).
 
